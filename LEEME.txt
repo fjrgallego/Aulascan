@@ -1,0 +1,3 @@
+AulaScan 0.2 — prototipo de cámara
+Imprime páginas 1–2 a tamaño real. Publica index.html y tarjetas.pdf en GitHub Pages (HTTPS). Abre la web en Chrome, activa cámara y gira cada tarjeta. A círculo, B cuadrado, C triángulo, D rombo. Requiere Internet para OpenCV. No probado con cámara real.
+Pendiente: grupos persistentes, cuestionarios, corrección, historial, exportación, imágenes, vídeo, audio y grabación, tipografía escolar libre, opciones 2–4, copias de seguridad y PWA. Sin IA ni subida de Word/PDF.
